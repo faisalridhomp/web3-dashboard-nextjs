@@ -1,0 +1,3 @@
+*.tsx linguist-detectable=true linguist-language=TypeScript
+README.md linguist-detectable=false
+LICENSE linguist-detectable=false
